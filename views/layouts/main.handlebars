@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{title}} · Meridian Desk</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="brand">
+      <span class="brand-mark">◷</span> Meridian Desk
+    </a>
+    <nav class="nav">
+      <a href="/"         class="nav-link {{#if (eq active 'home')}}is-active{{/if}}">Home</a>
+      <a href="/services" class="nav-link {{#if (eq active 'services')}}is-active{{/if}}">Our Services</a>
+      <a href="/contact"  class="nav-link {{#if (eq active 'contact')}}is-active{{/if}}">Contact Us</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    {{{body}}}
+  </main>
+
+  <footer class="site-footer">
+    <span>Open Monday–Friday · 09:00–17:00</span>
+    <span>© {{year}} Meridian Desk</span>
+  </footer>
+</body>
+</html>
